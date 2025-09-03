@@ -74,7 +74,7 @@ To empower the world with **AI-augmented DevOps ecosystems** where systems:
 ## 🔗 Connect  
 🌐 **Website** → [devopsdiplomat.in](https://devopsdiplomat.in)  
 🐙 **GitHub** → [ashu-cybertron](https://github.com/ashu-cybertron)  
-💼 **LinkedIn** → [ashutosh-k1](https://linkedin.com/in/ashutosh-k1)  
+💼 **LinkedIn** → [ashutosh-k1](https://linqkedin.com/in/ashutosh-k1)  
 🐦 **Twitter** → [@Ashutos10759591](https://twitter.com/Ashutos10759591)  
 📧 **Email** → devopsashutosh@gmail.com  
 
