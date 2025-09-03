@@ -1,4 +1,4 @@
-# 🌌 DevOps Diplomat — The Next-Gen Wiki
+# 🌌 DevOps Diplomat — The diplomat of Technology advancement for your need
 
 > ⚡ *Automating the Future. Scaling the Cloud. Powering AI & GenAI with DevOps.*
 
